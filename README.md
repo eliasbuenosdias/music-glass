@@ -21,6 +21,8 @@
   <img src="https://img.shields.io/badge/Engine-Rust_%26_Tauri-orange?style=for-the-badge&logo=rust" alt="Engine" />
 </p>
 
+[![MusicGlass | AlternativeTo](https://alternativeto.net/static/badges/badge-compact-color.svg)](https://alternativeto.net/software/musicglass/about/?utm_source=badge&utm_medium=referral)
+
 ---
 
 ## 📥 Download
